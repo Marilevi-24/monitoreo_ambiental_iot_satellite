@@ -1,0 +1,42 @@
+\section{Antecedentes y Estado del Arte}
+
+\subsection{2.1 Sistemas IoT Terrestres}
+
+Resulta revelador observar cómo las redes de sensores IoT han transformado el monitoreo ambiental en las últimas dos décadas. Despliegues distribuidos de bajo costo permiten capturar variables como temperatura, humedad, calidad del aire o pH del agua con resoluciones temporales de minutos o incluso segundos. 
+
+Uno de los desafíos persistentes que surge al analizar estas soluciones radica en su escalabilidad geográfica. Aunque ofrecen granularidad excepcional en puntos específicos, la cobertura se diluye rápidamente fuera de entornos urbanos o semi-urbanos. Wu et al. propusieron una arquitectura IoT escalable y de bajo presupuesto específicamente orientada a sensado en áreas remotas, demostrando viabilidad operativa con restricciones energéticas severas \cite{Wu2023}. No obstante, cabe matizar que incluso estos avances conservan limitaciones importantes en conectividad y mantenimiento a largo plazo cuando se extienden más allá de zonas con infraestructura mínima.
+
+En muchos casos estudiados, los nodos basados en LoRaWAN o NB-IoT logran autonomías de meses o años. Sin embargo, la densidad de sensores requerida para representatividad espacial sigue representando un cuello de botella económico y logístico. Esta realidad empuja inevitablemente hacia complementariedad con otras tecnologías de mayor alcance.
+
+\subsection{2.2 Observación Satelital y Sensores Remotos}
+
+Particularmente llamativo es el hecho de que las constelaciones satelitales actuales ofrecen una perspectiva sin parangón sobre procesos a escala planetaria. Instrumentos como Sentinel-2, Landsat o MODIS entregan series temporales multiespectrales que permiten mapear deforestación, eutrofización o islas de calor urbano con cobertura prácticamente global.
+
+Lejos de ser un asunto resuelto, estas plataformas enfrentan trade-offs inherentes. La resolución temporal de muchos sensores ópticos tiende a ser limitada por ciclos orbitales y condiciones atmosféricas. Aquí destaca el trabajo de Krondorf y colaboradores con el sistema ICARUS, que implementa IoT satelital de muy bajo consumo para monitoreo de vida silvestre, logrando comunicaciones eficientes incluso desde regiones polares o selvas densas \cite{Krondorf2022}. Su enfoque resalta las ventajas energéticas frente a soluciones satelitales puramente pasivas, aunque revela también retos en ancho de banda y latencia para aplicaciones que requieren respuesta inmediata.
+
+En la práctica, la integración de datos SAR (Synthetic Aperture Radar) ha mejorado la capacidad de penetración en nubes. Aun así, la brecha entre la visión sinóptica satelital y la medición precisa a nivel de suelo permanece como un punto débil estructural en muchos marcos de monitoreo actuales.
+
+\subsection{2.3 Enfoques de Fusión Existentes}
+
+Aunque los enfoques aislados han aportado conocimiento valioso, la verdadera complejidad emerge cuando se intenta fusionar ambas escalas de observación. Revisiones recientes revelan un panorama todavía fragmentado. Kumar et al. realizaron un análisis exhaustivo del rol de IoT en agricultura sostenible, extendible directamente a monitoreo ambiental más amplio, y concluyen que la mayoría de implementaciones permanecen en silos tecnológicos \cite{Kumar2024}.
+
+\begin{table}[h]
+\centering
+\caption{Revisión comparativa de trabajos previos en monitoreo ambiental}
+\label{tab:revision_comparativa}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Referencia} & \textbf{Enfoque Principal} & \textbf{Res. Temporal} & \textbf{Cobertura} & \textbf{Limitaciones Principales} \\
+\hline
+Wu et al. (2023) & IoT terrestre bajo costo & Alta & Regional/Local & Conectividad remota \\
+Krondorf et al. (2022) & IoT satelital (ICARUS) & Media & Global & Ancho de banda limitado \\
+Phan et al. (2023) & IoT + MODIS & Media-Alta & Regional & Dependencia de constelaciones específicas \\
+Cukjati et al. (2022) & Fusión IoT-satelital NO$_2$ & Alta & Local-Regional & Escalabilidad global \\
+Este trabajo & Arquitectura híbrida completa & Alta & Global & - \\
+\hline
+\end{tabular}
+\end{table}
+
+La tabla anterior sintetiza estas tendencias. Resulta claro que, si bien existen prototipos prometedores de fusión, pocos logran combinar efectivamente alta resolución temporal, cobertura global y costos sostenibles al mismo tiempo. La mayoría de soluciones híbridas actuales dependen de post-procesamiento offline o requieren infraestructuras de nube costosas, limitando su replicabilidad en países en desarrollo. 
+
+Esta brecha motiva directamente la propuesta que desarrollaremos en las siguientes secciones: un sistema que no solo integre sino que optimice la complementariedad entre capas terrestres y espaciales de manera nativa y reproducible.

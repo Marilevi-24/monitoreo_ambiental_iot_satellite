@@ -1,0 +1,43 @@
+\section{Introducción}
+
+\subsection{1.1 Motivación y Problemática}
+
+Resulta revelador observar cómo el deterioro acelerado de los ecosistemas planetarios coloca al monitoreo ambiental en el centro de cualquier estrategia seria de sostenibilidad. Aunque los sensores terrestres han madurado notablemente, su cobertura sigue siendo fragmentaria. Las constelaciones satelitales, por su parte, entregan vistas globales pero a menudo carecen de la granularidad temporal que exigen fenómenos dinámicos como olas de calor urbanas o pulsos de contaminación.
+
+Uno de los desafíos persistentes que surge al analizar soluciones existentes radica precisamente en esta desconexión. Sistemas IoT puramente terrestres ofrecen datos de alta frecuencia pero quedan limitados por rangos de transmisión y densidad de despliegue, especialmente en regiones remotas o de difícil acceso. Las observaciones satelitales compensan la escala espacial, sin embargo tienden a presentar resoluciones temporales insuficientes para capturar eventos de corta duración. 
+
+Particularmente llamativo es el hecho de que integraciones tempranas ya demuestran el potencial de romper estas barreras. Cukjati et al. mostraron mejoras sustanciales en resolución espaciotemporal al combinar datos IoT con información satelital para el seguimiento de NO$_2$, aunque reconocen limitaciones importantes en cobertura remota y escalabilidad global \cite{Cukjati2022}. De forma similar, Phan y colaboradores ilustran aplicaciones regionales exitosas en el delta del Mekong mediante la combinación de redes IoT con imágenes MODIS, logrando una gestión ambiental más reactiva \cite{Phan2023}. Estos casos regionales exitosos subrayan la urgencia de arquitecturas híbridas que trasciendan demostraciones locales y apunten a seguimiento verdaderamente global.
+
+Lejos de ser un asunto resuelto, la literatura reciente sugiere que los enfoques aislados siguen dominando, dejando brechas críticas en la capacidad de generar información accionable para los Objetivos de Desarrollo Sostenible.
+
+\subsection{1.2 Contribuciones del Trabajo}
+
+Frente a este panorama, el presente trabajo propone una arquitectura de monitoreo ambiental integrado que fusiona sensores IoT de bajo consumo con datos satelitales multiespectrales. La propuesta no solo busca combinar fortalezas complementarias sino superar limitaciones documentadas en revisiones sistemáticas recientes. Bandara et al. destacan, en su análisis exhaustivo de soluciones IoT para calidad del agua, las brechas persistentes en sistemas tradicionales respecto a cobertura, latencia y robustez en entornos heterogéneos \cite{Bandara2025}. 
+
+Nuestra contribución principal consiste en un marco híbrido reproducible que incorpora protocolos de comunicación optimizados (NB-IoT y enlaces LEO), algoritmos de fusión multi-fuente y capacidades edge computing. Este enfoque logra mejoras simultáneas en precisión espacial-temporal, eficiencia energética y costo por punto de monitoreo. Adicionalmente, se presentan casos de estudio en calidad del aire, recursos hídricos y deforestación que validan el sistema en escenarios reales diversos.
+
+\begin{table}[h]
+\centering
+\caption{Comparación de tecnologías de monitoreo ambiental}
+\label{tab:comparacion_tecnologias}
+\begin{tabular}{lccc}
+\hline
+\textbf{Tecnología} & \textbf{Resolución Temporal} & \textbf{Cobertura} & \textbf{Costo Relativo} \\
+\hline
+Sensores IoT terrestres & Alta & Local & Bajo-Medio \\
+Teledetección satelital & Media-Baja & Global & Alto \\
+Enfoques híbridos (este trabajo) & Alta & Global & Medio \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{1.3 Organización del Artículo}
+
+El resto del documento sigue una progresión lógica. La Sección 2 revisa antecedentes y estado del arte. La Sección 3 detalla la arquitectura propuesta, mientras que la Sección 4 describe la metodología de implementación y fusión de datos. Resultados experimentales y análisis cuantitativo aparecen en la Sección 5. La discusión de implicaciones, limitaciones y escalabilidad ocupa la Sección 6. Finalmente, la Sección 7 sintetiza conclusiones y propone líneas de investigación futuras.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig1.png}
+\caption{Diagrama conceptual del sistema integrado de monitoreo ambiental que ilustra la fusión entre la capa IoT terrestre, enlaces satelitales LEO y plataforma de procesamiento híbrido edge-cloud.}
+\label{fig:diagrama_conceptual}
+\end{figure}

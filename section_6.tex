@@ -1,0 +1,27 @@
+\section{Discusión}
+
+\subsection{6.1 Fortalezas y Debilidades}
+
+Resulta revelador observar cómo los resultados obtenidos confirman varias intuiciones que han madurado tras años siguiendo el desarrollo de sistemas de sensado distribuido. Entre las fortalezas más evidentes destaca la mejora simultánea en resolución temporal y cobertura espacial, algo que pocos enfoques aislados logran equilibrar. La fusión multimodal demostró ser particularmente efectiva para mitigar lagunas de datos en entornos dinámicos, generando alertas tempranas que habrían pasado desapercibidas con soluciones convencionales.
+
+Uno de los desafíos persistentes que surge al analizar estos sistemas híbridos, sin embargo, radica en su complejidad inherente. Bandara et al., en su revisión sistemática sobre integración IoT y servicios de localización para monitoreo de calidad del agua, identifican brechas recurrentes en robustez y mantenibilidad que siguen presentes en muchas propuestas actuales \cite{Bandara2025}. Nuestra implementación no escapa completamente a estas limitaciones: la dependencia de constelaciones LEO introduce costos de conectividad variables y vulnerabilidad ante posibles interferencias o fallos orbitales. 
+
+Además, el mantenimiento a largo plazo de los nodos terrestres en regiones remotas exige logística que puede resultar prohibitiva para instituciones con recursos limitados. No obstante, cabe matizar que los mecanismos de fallback edge y la optimización energética logran mantener funcionalidad básica incluso bajo degradación parcial, algo que representa una ventaja clara frente a sistemas monolíticos.
+
+\subsection{6.2 Impacto en ODS}
+
+Particularmente llamativo es el hecho de que arquitecturas como la propuesta aquí contribuyen de manera concreta a múltiples Objetivos de Desarrollo Sostenible. La capacidad de generar datos de alta granularidad y cobertura global resulta especialmente relevante para el ODS 13 (Acción por el Clima), el ODS 6 (Agua limpia y saneamiento) y el ODS 15 (Vida de ecosistemas terrestres).
+
+Phan y colaboradores ilustraron de forma práctica cómo sistemas IoT combinados con imágenes MODIS pueden habilitar una gestión ambiental más inteligente y reactiva, como se observó en el delta del Mekong \cite{Phan2023}. Nuestro trabajo extiende ese principio a escala global, ofreciendo no solo monitoreo sino también capacidad predictiva que puede informar políticas locales y nacionales. En los sitios piloto, por ejemplo, las alertas de degradación de calidad del agua permitieron intervenciones más tempranas que las derivadas exclusivamente de reportes satelitales.
+
+Lejos de ser un asunto resuelto, este impacto depende fuertemente de la adopción por parte de autoridades locales y comunidades. La democratización del acceso a los datos generados se vuelve entonces un aspecto crítico para evitar que la tecnología beneficie únicamente a entidades con mayor capacidad técnica.
+
+\subsection{6.3 Consideraciones de Escalabilidad}
+
+Aunque los enfoques tradicionales han aportado bases sólidas, la escalabilidad real de soluciones híbridas IoT-satelitales sigue representando un terreno lleno de matices. Wu et al. demostraron la viabilidad de arquitecturas IoT de bajo presupuesto en áreas remotas, destacando precisamente la importancia de minimizar costos operativos \cite{Wu2023}. Nuestra propuesta se alinea con esta filosofía al mantener costos por punto de monitoreo significativamente inferiores a estaciones de referencia tradicionales, aunque la inversión inicial en gateways satelitales requiere financiamiento estratégico.
+
+En términos operativos, la replicabilidad parece alta en regiones con ecosistemas similares a los sitios piloto. Sin embargo, contextos geopolíticos diferentes plantean desafíos adicionales: regulaciones de datos transfronterizos, soberanía de información y brechas digitales en capacitación técnica. 
+
+Desde el punto de vista ético, surge la cuestión del equilibrio entre vigilancia ambiental y privacidad de comunidades locales. El diseño debe incorporar mecanismos de anonimización y gobernanza distribuida para evitar usos indebidos. Bandara et al. enfatizan estas oportunidades y riesgos en integración IoT para sostenibilidad, recordándonos que la escalabilidad técnica sin consideraciones sociales tiende a generar soluciones frágiles a largo plazo \cite{Bandara2025}.
+
+En síntesis, las fortalezas técnicas del sistema abren puertas prometedoras, pero su adopción a gran escala dependerá tanto de innovaciones en costos y robustez como de marcos políticos e institucionales que faciliten su implementación inclusiva. Estos aspectos merecen atención prioritaria en los próximos desarrollos.

@@ -1,0 +1,20 @@
+{
+    "fig1.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas principales, sin sombras, sin gradientes, sin texto incrustado, sin elementos decorativos. Muestra arquitectura por capas: sensores IoT terrestres (nodos distribuidos), gateways de comunicación, constelación satelital LEO, capa de fusión de datos con bloques de Kalman/ML, plataforma cloud/edge. Usa flechas limpias de flujo de datos, iconos minimalistas de satélite, sensores y nube. Estilo IEEE técnico vectorial claro y profesional."
+    },
+    "tabla2.png": {
+        "prompt_ia": "NO GENERAR - Tabla ya incluida en LaTeX como tabular"
+    },
+    "fig2.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y texto de bloques, sin sombras, sin gradientes, sin texto incrustado dentro de iconos. Muestra arquitectura por capas verticales conectadas con flechas de flujo de datos limpias: Capa inferior - Nodos IoT distribuidos (iconos de sensores circulares), Capa media - Gateways y enlaces satelitales LEO (iconos de satélites y ondas), Capa superior - Plataforma de fusión con bloques edge computing y cloud (nube estilizada). Incluye bloques de Kalman Filter, LSTM+ViT y base de datos. Estilo vectorial técnico profesional IEEE, líneas rectas y claras, disposición jerárquica limpia."
+    },
+    "fig3.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas, sin sombras, sin gradientes, sin texto incrustado dentro de iconos. Flujograma de procesamiento horizontal o vertical limpio: bloques rectangulares conectados por flechas direccionales. Muestra etapas: Adquisición Sensores IoT → Preprocesamiento Edge → Transmisión Satelital/Terrestre → Filtro Kalman → Fusión ML (LSTM+ViT) → Análisis Cloud → Alertas y Visualización. Incluye ramas condicionales para clima adverso y fallback. Estilo vectorial técnico profesional IEEE, disposición clara y jerárquica."
+    },
+    "fig4.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y ejes, sin sombras, sin gradientes, sin texto incrustado dentro de elementos gráficos. Composición dividida: lado izquierdo mapa de calor georreferenciado con gradiente de color para PM2.5 (escala de bajo a alto), lado derecho series temporales superpuestas (tres líneas: IoT pura, Satelital, Fusión Híbrida). Incluye ejes claros, leyenda minimalista con líneas y colores diferenciados. Estilo vectorial técnico profesional IEEE, disposición limpia y comparativa."
+    },
+    "nota": {
+        "prompt_ia": "No se requieren figuras ni tablas en esta sección de Conclusiones según los insumos especificados."
+    }
+}
